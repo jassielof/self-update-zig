@@ -1,0 +1,12 @@
+[submodule "references/rust-self-update"]
+	path = references/rust-self-update
+	url = https://github.com/jaemk/self_update
+[submodule "references/updater-zig"]
+	path = references/updater-zig
+	url = https://github.com/muhammad-fiaz/updater.zig
+[submodule "references/replace-exe-zig"]
+	path = references/replace-exe-zig
+	url = https://github.com/weezy20/replace-exe
+[submodule "references/rust-self-replace"]
+	path = references/rust-self-replace
+	url = https://github.com/mitsuhiko/self-replace
